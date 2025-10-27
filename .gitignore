@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# IDE/Editor folders
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment/Config files
+.env
+.env.local
+*.config
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build/Output folders
+dist/
+build/
+out/
+
+# Cache folders
+.cache/
+.temp/
